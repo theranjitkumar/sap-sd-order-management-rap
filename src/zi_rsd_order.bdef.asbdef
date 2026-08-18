@@ -1,0 +1,14 @@
+managed implementation in class zbp_i_rsd_order unique;
+strict ( 2 );
+
+define behavior for ZI_RSD_ORDER //alias <alias_name>
+persistent table zrsd_order
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) OrderId;
+}
