@@ -1,0 +1,5 @@
+@EndUserText.label: 'Order service defination'
+define service ZRSD_ORDER_SRV {
+  expose ZC_RSD_ORDER     as SalesOrder;
+  expose ZC_SD_ORDER_ITEM as SalesOrderItem;
+}
