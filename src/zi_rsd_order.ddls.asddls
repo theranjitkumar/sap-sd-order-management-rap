@@ -2,7 +2,8 @@
 @EndUserText.label: 'Order cds interface'
 @Metadata.ignorePropagatedAnnotations: true
 define root view entity ZI_RSD_ORDER as select from zrsd_order
-//composition of target_data_source_name as _association_name
+association [0..1] to ZI_RSD_ORDER_ITEM as _items
+on $projection.OrderId = _items.OrderId
 {
     key order_id as OrderId,
     customer_id as CustomerId,
@@ -11,6 +12,7 @@ define root view entity ZI_RSD_ORDER as select from zrsd_order
     currency as Currency,
     total_amount as TotalAmount,
     created_by as CreatedBy,
-    created_at as CreatedAt
-   // _association_name // Make association public
+    created_at as CreatedAt,
+    
+    _items // Make association public
 }

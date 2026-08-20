@@ -6,7 +6,9 @@
 "ZRSD_ORDER"
 ],
 "ASSOCIATED":
-[],
+[
+"ZI_RSD_ORDER_ITEM"
+],
 "BASE":
 [],
 "ANNO_REF":
